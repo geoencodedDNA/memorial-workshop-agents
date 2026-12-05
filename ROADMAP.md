@@ -20,6 +20,8 @@ A customer asks for a simple granite headstone with a short inscription and inst
 
 ## 2. Try it on a small number of jobs
 
+In parallel, prototype one product page, a customer-facing design preview and a draft material order using the same fictional record. See [Design and online sales](DESIGN-AND-ONLINE-SALES.md) for what we would build before taking orders online.
+
 Only after the fictional trial works, try a small, supervised pilot. Start with one job type and keep the existing process available as a fallback. Check whether the time saved on paperwork is worth the time spent reviewing the agents’ work. Publish only sanitised examples.
 
 ## 3. Cover more of the workshop
