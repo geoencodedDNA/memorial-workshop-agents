@@ -12,32 +12,36 @@ I’m taking over a family stonework business. We’ll start with headstones and
 6. **Keep the experiment shareable.** Use fictional orders first. Publish blank templates, fictional examples and what we learned, not names, inscriptions, grave locations, family photos, supplier terms or customer messages.
 7. **Measure the boring things.** Compare time spent, manual corrections and missing details against the same job done by hand. Keep the old process available if the new one makes work harder.
 
-## Three roles for the first pilot
+## The planned bot team
 
-| Planned bot | What it takes in | What it hands back | When it stops |
-| --- | --- | --- | --- |
-| **Enquiry and Intake** | A sample enquiry and our intake checklist | A job brief and a short list of follow-up questions | No customer message is sent. Missing details stay open. |
-| **Quoting** | The confirmed brief and dated prices from approved sources | An itemised draft quote and a list of assumptions | No price or delivery date is promised. I approve the quote before it goes out. |
-| **Workshop and Installation** | The approved quote and current inscription proof | A work-order draft, materials list and installation checklist | No production release without approval of the current proof and confirmation of site measurements. |
+I’m designing this as a one-person company with a team of specialist bots. I make the commercial decisions and work with craftspeople, installers and suppliers. The bots keep the paperwork and handoffs moving. Each role below has a clear output and a point where it hands the decision back.
 
-I’ll coordinate the first runs myself. If the handoffs become repetitive, a coordinator bot can prepare a list of blocked orders and decisions for me. It won’t approve its own work or override the person responsible.
-
-## Coverage for a one-person company
-
-The three pilot bots are enough to test a handoff, but they do not cover the whole company. The map below is the intended coverage. A role can be a checklist or a saved routine inside a bot; it does not have to be a separate bot. Configure more only when a supervised trial shows a recurring bottleneck.
-
-| Work area | What I want help with | Who makes the call |
+| Bot | What it prepares | What needs a person |
 | --- | --- | --- |
-| **Sales and customer care** | Enquiries, draft quotes, follow-ups, order status and after-sales requests | I approve prices, dates, replies and complaint resolutions. |
-| **Memorial design** | Drawing options, 2D/3D previews, inscription layouts and revision tracking | The customer approves the proof; the workshop checks the buildable drawing. |
-| **Materials and workshop operations** | Compare supplier offers, draft purchase orders, prepare work orders, schedule fabrication and installation, and assemble quality checklists | I approve purchases and commitments. The craftspeople verify the site, inspect the work and sign off the installation. |
-| **Website, catalogue and promotion** | Product pages, catalogue upkeep, supported configurations, brochures, social content and draft ads | I approve publications, price rules and campaign spend. |
-| **Administration and finance** | Prepare invoice inputs and documents for the accountant, flag overdue payments and show costs against quotes | I verify the records and approve invoices, payments and refunds. The accountant handles filings. |
-| **Owner’s overview and improvement** | A short daily list of blocked orders and decisions; a weekly view of time, rework and margin | I set priorities and decide what to change, automate next or stop. |
+| **Business Coordinator** | Daily list of blocked orders and decisions; assigns the next step from the shared order record | I set priorities and resolve exceptions. The coordinator cannot approve another bot’s work. |
+| **Enquiry and Intake** | Job brief from the web form, call or email; follow-up questions for missing facts | I approve external replies. Missing measurements stay open. |
+| **Memorial Design and 3D** | Design options, 2D and 3D previews and a draft technical drawing | The workshop checks fit, material and buildability. A render isn’t a production drawing. |
+| **Inscription and Proofing** | Lettering proof, character-by-character comparison and version history | The customer approves the exact text and layout; a revision cancels the old release. |
+| **Product Catalogue** | Product IDs, approved options and finishes, images and price basis | I approve what is listed and the source of each price. |
+| **Website and Online Store** | Product pages, enquiry form, configurator, order records and online checkout or deposit workflow | I approve publication, checkout rules and changes that affect real customers. |
+| **Marketing and Creative** | Brochures, social posts, approved product visuals, short videos and draft ads | I approve publication and spend. No family material goes public without permission. |
+| **Quoting and Costing** | Itemised quote, assumptions, installation costs and expected margin | I approve the offer and any price or lead-time commitment. |
+| **Sales and Customer Care** | Quote follow-up, order status and after-sales replies | I handle sensitive conversations, complaints and commitments. |
+| **Sourcing and Purchasing** | Material take-off, supplier comparison, availability checks and draft purchase orders | I approve purchases and substitutions; the workshop confirms finish and material. |
+| **Workshop and Production** | Work orders, fabrication sequence and capacity plan tied to the approved revision | The workshop releases work only with confirmed site dimensions and the current approved proof. |
+| **Quality and Release** | Drawing and order consistency checks, inspection checklist and sign-off record | A craftsperson checks the physical monument; a bot checklist cannot release it. |
+| **Delivery and Installation** | Access checklist, logistics plan, installation schedule and handover record | The installer verifies site conditions; I commit to dates. |
+| **Finance and Invoicing** | Invoice inputs, deposit and balance tracking, job-cost comparison and cash overview | I approve invoices, payments and refunds. The accountant handles filings. |
+| **Administration and Records** | Organised job files, approval history, templates and document-retention reminders | I control access and review what may be shared or retained. |
+| **Business Development** | Product ideas, service experiments and a review of time, rework and margins | I decide what to test or drop. Spatial planning and GIS are a separate future line of work. |
 
-The pilot is **Intake → Quoting → Workshop and Installation**, with me coordinating and supplying approved designs and supplier inputs. Next add repeatable design and purchasing tasks, then the storefront and promotional work. After-sales and invoice preparation can begin as checklists before becoming agent workflows. A coordinator becomes useful when I’m spending time reconciling several jobs, not on day one. Spatial planning and GIS remain a separate future line of work.
+## How the team works together
 
-See [Design and online sales](DESIGN-AND-ONLINE-SALES.md) for what the catalogue, promotion and order flow have in common.
+**Catalogue and promotion → web enquiry → design and proof → quote and acceptance → material order → fabrication → quality check → installation → invoice and after-sales.** The coordinator watches for blocked handoffs. Administration keeps the record, and business development uses the results to decide what to improve next.
+
+[Order M-001](M001-WORKED-EXAMPLE.md) is the first example for testing those handoffs. If the inscription changes after approval, Proofing marks the old proof superseded, Quoting checks whether the price changes, Purchasing checks whether the material is affected, and Production holds the work order until the new proof and any affected documents are approved.
+
+[Design and online sales](DESIGN-AND-ONLINE-SALES.md) shows how the catalogue, promotion and order flow fit the workshop.
 
 ## A handoff anyone can copy
 
