@@ -2,7 +2,7 @@
 
 ## 1. Get one order through the workflow
 
-**Status: planned.** Start with three roles: intake, quoting and job preparation. Keep one order record and a list of open questions. Each role updates the same record; a later role should never infer a detail the earlier role left open.
+**Status: planned.** Use the [full bot team](WORKING-WITH-BOTS.md) as the design for the company. M-001 tests the handoffs on one order: catalogue and enquiry, design and proofing, quote, purchase draft, production, quality, installation and the invoice record. Keep one order record and a list of open questions. Each role updates the same record; a later role should never infer a detail the earlier role left open.
 
 ### Trial order M-001 (fictional)
 
@@ -24,7 +24,7 @@ A customer asks for a simple granite headstone with a short inscription and inst
 
 In parallel, prototype one product page, a customer-facing design preview and a draft material order using the same fictional record. See [Design and online sales](DESIGN-AND-ONLINE-SALES.md) for what we would build before taking orders online.
 
-Only after the fictional trial works, try a small, supervised pilot. Start with one job type and keep the existing process available as a fallback. Check whether the time saved on paperwork is worth the time spent reviewing the agents’ work. Publish only sanitised examples.
+Try the agreed handoffs on a small, supervised series of jobs. Start with one job type and keep the existing process available as a fallback. Check whether the time saved on paperwork is worth the time spent reviewing the agents’ work. Publish only sanitised examples.
 
 ## 3. Cover more of the workshop
 
