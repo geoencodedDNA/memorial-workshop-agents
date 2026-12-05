@@ -24,6 +24,8 @@ I’ll coordinate the first runs myself. If the handoffs become repetitive, a co
 
 ## Roles we can add later
 
+The [design, promotion and online sales plan](DESIGN-AND-ONLINE-SALES.md) covers the roles that prepare memorial designs, keep the website catalogue current and make campaign materials. The first prototype uses the same fictional order as the workshop trial.
+
 - **Suppliers and Purchasing:** compare written offers, track lead times and flag missing confirmations. A person places orders.
 - **Scheduling and Follow-up:** suggest a workshop and installation schedule based on confirmed materials and capacity. A person commits to dates.
 - **Quality and Handover:** check document versions and prepare the final checklist. The person doing the work checks the actual monument.
