@@ -1,17 +1,21 @@
 # Grok Bots for a Memorial Workshop
 
-I’m taking over a family stonework business. My father spent around twenty years making headstones and doing stonework. I want to carry on the craft and make it easier to manage the work around it, from the first enquiry to installation.
+I’m taking over a family stonework business. My father spent around twenty years making headstones and doing stonework. I want to carry on the craft and build a workshop where a small team can keep track of each order, from the first enquiry to installation.
 
-I’ll start with memorials: new headstones and inscriptions. Spatial planning and GIS are areas I’d like to explore later, once the workshop has a rhythm of its own.
+## The problem
 
-## What I want to test
+A memorial is made to order. The dimensions, material, inscription, price and installation details all have to survive the handoff from the first conversation to the person doing the work. If the inscription changes after a quote is approved, the workshop needs to know which version to use. If the site hasn't been measured, an agent shouldn't turn a guess into a production instruction.
 
-Can a small team use Grok Bots to keep a custom order moving without losing information along the way? One bot would turn an enquiry into a brief and flag what’s missing. Another would turn confirmed details and supplier prices into a draft quote. Once the quote is approved, a third would prepare the work order and track what’s needed for production and installation.
+## What I’m building first
 
-Grok can prepare and check the paperwork. I’ll approve the price, the inscription and any commitment to a customer or supplier.
+I’m designing a small workflow for **new headstones and inscriptions**. An intake bot would turn an enquiry into a brief and flag missing information. A quoting bot would use confirmed details and supplier prices to draft an itemised offer. Once the quote is approved, a job preparation bot would turn the approved information into a work order and flag anything still needed for production or installation.
 
-## The first pilot
+I’ll approve the price, the inscription and any commitment to a customer or supplier. The workshop team will still confirm what’s on site and check the finished work.
 
-I’ll run one fictional order through the workflow, using made-up customer and supplier data. I want to know whether the bots ask the right follow-up questions, carry the same details from the quote to the work order, and leave anything unconfirmed for me to decide.
+## Where this could go
 
-This is still at the planning stage. I’ll share the test, what we have to correct by hand and what turns out to be worth keeping.
+1. **One fictional order.** Test the handoff from enquiry to work order, including a late change to the inscription.
+2. **A small supervised pilot.** If the first test works, try the workflow on a few jobs and measure how much time and rework it actually saves.
+3. **More of the workshop.** Extend it to supplier follow-up, scheduling, installation and quality checks where the pilot shows a need. Spatial planning and GIS may become a separate line of work later; they’re outside this pilot.
+
+**Current status:** the workflow and [first trial](ROADMAP.md) are documented here. The bots haven’t run the trial yet. The public examples will use fictional or anonymised data.
