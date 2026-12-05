@@ -6,7 +6,7 @@
 
 ### Trial order M-001 (fictional)
 
-[See the worked example and measurement sheet](M001-WORKED-EXAMPLE.md). The example is ready; the timed human-only and Grok-assisted runs are still pending.
+[See the worked example and measurement sheet](M001-WORKED-EXAMPLE.md). Use it to compare the manual workflow with the Grok-assisted workflow.
 
 A customer asks for a simple granite headstone with a short inscription and installation. They have not confirmed the opening dimensions, exact inscription or site access. Use invented prices and lead times only, explicitly marked as test data. No messages, orders or invoices are actually sent.
 
