@@ -1,6 +1,8 @@
 # Grok Bots for a Memorial Workshop
 
-I’m taking over a family stonework business. My father spent around twenty years making headstones and doing stonework. I want to carry on the craft and build a workshop where a small team can keep track of each order, from the first enquiry to installation.
+I’m building a one-person memorial business, taking over a craft my father practised for around twenty years. I want to run the catalogue, quotes, purchasing and customer follow-up myself, while working with craftspeople and suppliers to make and install the monuments.
+
+Before bringing in Grok Bots, I’ll run the same fictional order by hand. Then I’ll repeat it with the bots to see where they save time and which decisions still need me.
 
 ## The problem
 
@@ -22,6 +24,6 @@ The bigger goal is to use bots to develop memorial designs and previews, prepare
 2. **A small supervised pilot.** If the first test works, try the workflow on a few jobs and measure how much time and rework it actually saves.
 3. **More of the workshop.** Extend it to design, materials purchasing, a public catalogue, promotion and online sales, alongside scheduling, installation and quality checks. Spatial planning and GIS may become a separate line of work later; they’re outside this pilot.
 
-**Current status:** the workflow and [first trial](ROADMAP.md) are documented here. The bots haven’t run the trial yet. The public examples will use fictional or anonymised data.
+**Current status:** the workflow and [first trial](ROADMAP.md) are documented here. The [worked example](M001-WORKED-EXAMPLE.md) is ready; the timed comparison hasn’t run yet. The public examples will use fictional or anonymised data.
 
 [Working principles and bot roles](WORKING-WITH-BOTS.md) · [Roadmap and first trial](ROADMAP.md)
