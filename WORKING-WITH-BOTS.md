@@ -22,17 +22,22 @@ I’m taking over a family stonework business. We’ll start with headstones and
 
 I’ll coordinate the first runs myself. If the handoffs become repetitive, a coordinator bot can prepare a list of blocked orders and decisions for me. It won’t approve its own work or override the person responsible.
 
-## Roles we can add later
+## Coverage for a one-person company
 
-The [design, promotion and online sales plan](DESIGN-AND-ONLINE-SALES.md) covers the roles that prepare memorial designs, keep the website catalogue current and make campaign materials. The first prototype uses the same fictional order as the workshop trial.
+The three pilot bots are enough to test a handoff, but they do not cover the whole company. The map below is the intended coverage. A role can be a checklist or a saved routine inside a bot; it does not have to be a separate bot. Configure more only when a supervised trial shows a recurring bottleneck.
 
-- **Suppliers and Purchasing:** compare written offers, track lead times and flag missing confirmations. A person places orders.
-- **Scheduling and Follow-up:** suggest a workshop and installation schedule based on confirmed materials and capacity. A person commits to dates.
-- **Quality and Handover:** check document versions and prepare the final checklist. The person doing the work checks the actual monument.
-- **Office Administration:** assemble job documents and draft reminders. Keep invoices and accounting in the existing system; don’t have a bot send invoices or move money.
-- **Business Development:** keep a backlog of ideas and compare them against what the workshop actually needs. Spatial planning and GIS may become a separate line of work later and won’t go into the memorial pilot.
+| Work area | What I want help with | Who makes the call |
+| --- | --- | --- |
+| **Sales and customer care** | Enquiries, draft quotes, follow-ups, order status and after-sales requests | I approve prices, dates, replies and complaint resolutions. |
+| **Memorial design** | Drawing options, 2D/3D previews, inscription layouts and revision tracking | The customer approves the proof; the workshop checks the buildable drawing. |
+| **Materials and workshop operations** | Compare supplier offers, draft purchase orders, prepare work orders, schedule fabrication and installation, and assemble quality checklists | I approve purchases and commitments. The craftspeople verify the site, inspect the work and sign off the installation. |
+| **Website, catalogue and promotion** | Product pages, catalogue upkeep, supported configurations, brochures, social content and draft ads | I approve publications, price rules and campaign spend. |
+| **Administration and finance** | Prepare invoice inputs and documents for the accountant, flag overdue payments and show costs against quotes | I verify the records and approve invoices, payments and refunds. The accountant handles filings. |
+| **Owner’s overview and improvement** | A short daily list of blocked orders and decisions; a weekly view of time, rework and margin | I set priorities and decide what to change, automate next or stop. |
 
-These are planned roles, not a list of active bots. Some may work better as a checklist or a saved procedure than as separate agents.
+The pilot is **Intake → Quoting → Workshop and Installation**, with me coordinating and supplying approved designs and supplier inputs. Next add repeatable design and purchasing tasks, then the storefront and promotional work. After-sales and invoice preparation can begin as checklists before becoming agent workflows. A coordinator becomes useful when I’m spending time reconciling several jobs, not on day one. Spatial planning and GIS remain a separate future line of work.
+
+See [Design and online sales](DESIGN-AND-ONLINE-SALES.md) for what the catalogue, promotion and order flow have in common.
 
 ## A handoff anyone can copy
 
