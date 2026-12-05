@@ -1,6 +1,6 @@
-# Order M-001: a worked example before Grok Bots
+# Order M-001: a fictional workshop trial
 
-This is a fictional example worked through on paper. It is not a real enquiry, quote or supplier order. Nothing was sent, purchased or fabricated. The figures, material availability and approvals below are test inputs, not claims about the workshop. We have not timed an operator run yet.
+This is a fictional example worked through on paper. It is not a real enquiry, quote or supplier order. Nothing was sent, purchased or fabricated. The figures, material availability and approvals below are test inputs, not claims about the workshop. Use it to compare a manual run with a Grok-assisted run.
 
 ## 1. Mock product page
 
@@ -58,11 +58,11 @@ WO1 references Q1, PO1 and proof D1. Before release, check the approved dimensio
 
 | Measure | Human-only run | Grok-assisted run |
 | --- | --- | --- |
-| Active minutes by step: catalogue, intake, design, quote, purchase draft, work order | Not measured | Not run |
-| Fields copied between documents | Not measured | Not run |
-| Missing details or wrong revisions caught | Not measured | Not run |
-| Owner interventions beyond required approvals | Not measured | Not run |
-| Did the changed inscription stop the old work order? | Expected: yes; not tested | Expected: yes; not tested |
+| Active minutes by step: catalogue, intake, design, quote, purchase draft, work order | To record | To record |
+| Fields copied between documents | To record | To record |
+| Missing details or wrong revisions caught | To record | To record |
+| Owner interventions beyond required approvals | To record | To record |
+| Did the changed inscription stop the old work order? | Expected: yes | Expected: yes |
 
 Use the same inputs and late change for both runs. Count active work separately from waiting, and keep human approval in both. The question is whether one owner needs fewer manual handoffs without losing control of the job.
 
