@@ -12,11 +12,15 @@ I’m designing a small workflow for **new headstones and inscriptions**. An int
 
 I’ll approve the price, the inscription and any commitment to a customer or supplier. The workshop team will still confirm what’s on site and check the finished work.
 
+## Design, materials and online sales
+
+The bigger goal is to use bots to develop memorial designs and previews, prepare material orders, build the website and create brochures, social content and ads. I want customers to be able to browse and configure standard options online, and to request and accept a quote for custom work. [See how design and online sales would connect to the workshop](DESIGN-AND-ONLINE-SALES.md).
+
 ## Where this could go
 
 1. **One fictional order.** Test the handoff from enquiry to work order, including a late change to the inscription.
 2. **A small supervised pilot.** If the first test works, try the workflow on a few jobs and measure how much time and rework it actually saves.
-3. **More of the workshop.** Extend it to supplier follow-up, scheduling, installation and quality checks where the pilot shows a need. Spatial planning and GIS may become a separate line of work later; they’re outside this pilot.
+3. **More of the workshop.** Extend it to design, materials purchasing, a public catalogue, promotion and online sales, alongside scheduling, installation and quality checks. Spatial planning and GIS may become a separate line of work later; they’re outside this pilot.
 
 **Current status:** the workflow and [first trial](ROADMAP.md) are documented here. The bots haven’t run the trial yet. The public examples will use fictional or anonymised data.
 
