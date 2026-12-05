@@ -19,3 +19,5 @@ I’ll approve the price, the inscription and any commitment to a customer or su
 3. **More of the workshop.** Extend it to supplier follow-up, scheduling, installation and quality checks where the pilot shows a need. Spatial planning and GIS may become a separate line of work later; they’re outside this pilot.
 
 **Current status:** the workflow and [first trial](ROADMAP.md) are documented here. The bots haven’t run the trial yet. The public examples will use fictional or anonymised data.
+
+[Working principles and bot roles](WORKING-WITH-BOTS.md) · [Roadmap and first trial](ROADMAP.md)
